@@ -1,0 +1,6 @@
+[submodule "frontend"]
+	path = frontend
+	url = https://github.com/AVK9155/Indian-Heritage-Frontend.git
+[submodule "backend"]
+	path = backend
+	url = https://github.com/AVK9155/Indian-Heritage-Backend.git
